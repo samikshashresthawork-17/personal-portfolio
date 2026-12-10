@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Samiksha Shrestha — UI/UX &amp; Product Designer</title>
+  <meta name="description" content="Portfolio of Samiksha Shrestha, a UI/UX and product designer from Pokhara, Nepal, designing games and mobile apps.">
+  <meta name="theme-color" content="#F3EFE6">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER (sticky) ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo">Samiksha<span>.</span></a>
+      <nav class="main-nav" id="main-nav" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#contact" class="btn btn-dark btn-pill header-cta">Let’s talk</a>
+      <button class="nav-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow gold">UI/UX &amp; Product Designer</p>
+          <p class="hero-hi">Hi, I’m <strong>Samiksha Shrestha</strong>.</p>
+          <h1 class="hero-title" aria-label="I design playful games, calm mobile apps, clear user flows and smart AI workflows.">
+            I design<br><span class="type-line"><em id="typed">playful games.</em><span class="caret" aria-hidden="true"></span></span>
+          </h1>
+          <p class="hero-lead">I turn fuzzy ideas into calm, usable screens — mostly for games and mobile apps that people actually enjoy.</p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-gold">Explore projects →</a>
+            <a href="#contact" class="btn btn-ghost">Contact me</a>
+          </div>
+          <p class="hero-location"><span aria-hidden="true"></span>Based in Pokhara, Nepal</p>
+        </div>
+
+        <div class="hero-visual">
+          <!-- Colour-reveal photo: hover to paint colour back in, click to show it all -->
+          <button type="button" class="lens" id="lens" aria-label="Toggle full colour photo" aria-pressed="false">
+            <img src="assets/images/profile.jpg" alt="Portrait photo" class="lens-base">
+            <img src="assets/images/profile.jpg" alt="" aria-hidden="true" class="lens-colour">
+            <span class="lens-ring" aria-hidden="true"></span>
+            <span class="lens-label">Hover to reveal colour</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section">
+      <div class="container">
+        <p class="eyebrow">About me</p>
+        <h2 class="about-statement">An engineer’s brain with a designer’s eye — I start with <em>research</em> and end with pixels people <span class="highlight">enjoy</span>.</h2>
+        <div class="about-body">
+          <div class="about-text">
+            <p>I’m an innovative UI/UX designer with a creative mindset and a strong problem-solving approach. My Software Engineering degree helps me design things that are both lovely and buildable.</p>
+            <p>A graphic design bootcamp in 2022 is where I discovered my passion. I’m appreciated for user-friendly designs that solve problems and improve engagement — delivered consistently, with my team.</p>
+          </div>
+          <div class="process">
+            <article class="card process-card"><span>01</span><h3>Research</h3><p>Market research to find real user problems.</p></article>
+            <article class="card process-card"><span>02</span><h3>Prototype</h3><p>Wireframes in Figma to test flows early.</p></article>
+            <article class="card process-card"><span>03</span><h3>Polish</h3><p>Visual &amp; icon design down to the pixel.</p></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE (chat) ============ -->
+    <section id="experience" class="section section-white">
+      <div class="container chat-layout">
+        <div class="chat-col">
+          <p class="eyebrow">Experience</p>
+          <h2 class="section-title">Ask me <em>questions</em></h2>
+          <p class="chat-hint">Tap a question and I’ll answer it in the chat.</p>
+          <div class="chat-box">
+            <div class="chat-head">
+              <span class="chat-avatar" aria-hidden="true">S</span>
+              <div><strong>Samiksha</strong><span class="chat-status">● usually replies in seconds</span></div>
+            </div>
+            <div class="chat-log" id="chat-log" aria-live="polite">
+              <div class="msg msg-her">Hi! I’m Samiksha. Ask me anything about my experience.</div>
+            </div>
+          </div>
+        </div>
+        <div class="chat-questions">
+          <p class="chat-pick">Pick a question</p>
+          <div class="question-list" id="questions">
+            <button type="button" class="ask" data-a="I’m a UI/UX Designer at Yarsa Labs in Pokhara — since September 2024.">Where do you work now?</button>
+            <button type="button" class="ask" data-a="As a UI/UX intern in January 2024, then a trainee from March to August 2024.">How did you start at Yarsa Labs?</button>
+            <button type="button" class="ask" data-a="Yes — I was a mentor with Women Leaders in Technology from May 2024 to October 2025.">Do you mentor anyone?</button>
+            <button type="button" class="ask" data-a="Enumerator for the Central Bureau of Statistics, Nepal, in November–December 2021.">What was your very first role?</button>
+            <button type="button" class="ask" data-a="Through a Graphics Design Bootcamp by Code for Change in 2022. That’s where I found my passion.">How did you get into design?</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <!-- These six projects are PLACEHOLDERS — replace them (and the pages in /projects) with your real work. -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Projects</p>
+            <h2 class="section-title">My work</h2>
+          </div>
+          <div class="filters" role="group" aria-label="Filter projects">
+            <button type="button" class="chip" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="chip" data-filter="games" aria-pressed="false">Games</button>
+            <button type="button" class="chip" data-filter="apps" aria-pressed="false">Apps</button>
+            <button type="button" class="chip" data-filter="web" aria-pressed="false">Web</button>
+          </div>
+        </div>
+
+        <div class="project-grid" id="project-grid">
+          <a class="project-card" data-category="web" href="projects/learning-dashboard.html">
+            <div class="project-media" style="--tile: #E9E1F0"><img class="project-thumb" src="assets/images/learning-dashboard-thumb.jpg" alt="Lumina online learning dashboard"><span class="project-tag">Web</span></div>
+            <div class="project-body">
+              <p class="project-type">Web · Dashboard design</p>
+              <h3>Lumina — Learning Dashboard</h3>
+              <p>A calm, focused home for learners to continue lessons, track progress and never miss a deadline.</p>
+              <span class="project-link">View case study →</span>
+            </div>
+          </a>
+          <a class="project-card" data-category="games" href="projects/puzzle-quest.html">
+            <div class="project-media" style="--tile: #F3D9CC"><img class="project-thumb" src="assets/images/puzzle-quest-thumb.jpg" alt="Tumble Cove match-3 puzzle game"><span class="project-tag">Games</span></div>
+            <div class="project-body">
+              <p class="project-type">Game · Game UI</p>
+              <h3>Tumble Cove</h3>
+              <p>A mobile match-3 puzzle set in a cozy beach cove — UI design and Defold build.</p>
+              <span class="project-link">View case study →</span>
+            </div>
+          </a>
+          <a class="project-card" data-category="apps" href="projects/habit-tracker.html">
+            <div class="project-media" style="--tile: #DCE4F7"><img class="project-thumb" src="assets/images/habit-tracker-thumb.jpg" alt="Tend habit tracker app"><span class="project-tag">Apps</span></div>
+            <div class="project-body">
+              <p class="project-type">App · Mobile &amp; tablet</p>
+              <h3>Tend — Habit Tracker</h3>
+              <p>A calm habit tracker for mobile and tablet. One tap to log, honest progress, gentle reminders.</p>
+              <span class="project-link">View case study →</span>
+            </div>
+          </a>
+          <a class="project-card" data-category="apps" href="projects/food-delivery.html">
+            <div class="project-media" style="--tile: #F3DCC8"><img class="project-thumb" src="assets/images/food-delivery-thumb.jpg" alt="Plateful food delivery app"><span class="project-tag">Apps</span></div>
+            <div class="project-body">
+              <p class="project-type">App · Mobile &amp; tablet</p>
+              <h3>Plateful — Food Delivery App</h3>
+              <p>A mobile and tablet ordering experience focused on fast choices and clear, calm delivery updates.</p>
+              <span class="project-link">View case study →</span>
+            </div>
+          </a>
+        </div>
+        <div class="more-wrap">
+          <button type="button" class="btn btn-gold btn-pill" id="view-more" aria-expanded="false">View more projects ↓</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION + CERTIFICATION ============ -->
+    <section id="education" class="section section-white">
+      <div class="container two-col">
+        <div>
+          <p class="eyebrow">Education</p>
+          <h2 class="section-title small">Where I learned</h2>
+          <ul class="edu-list">
+            <li><div><h3>B.E. Software Engineering</h3><p>School of Engineering, Pokhara University</p></div><time>2018 — 2023</time></li>
+            <li><div><h3>+2 Level</h3><p>Diamond Secondary School, Pokhara</p></div><time>2016 — 2018</time></li>
+            <li><div><h3>SLC</h3><p>Diamond Secondary School, Pokhara</p></div><time>2013 — 2016</time></li>
+          </ul>
+        </div>
+        <div id="certification">
+          <p class="eyebrow">Certification</p>
+          <h2 class="section-title small">Recognition</h2>
+          <article class="card cert-card">
+            <span class="cert-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 22l5-3 5 3-1.5-8"/></svg></span>
+            <div><h3>Nepal Engineer’s License</h3><p class="meta">Nepal Engineering Council · [YEAR]</p><p>Licensed engineer, registered with the Nepal Engineering Council.</p></div>
+          </article>
+          <article class="card cert-card">
+            <span class="cert-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 22l5-3 5 3-1.5-8"/></svg></span>
+            <div><h3>Mentorship Certification</h3><p class="meta">Women Leaders in Technology · 2025</p><p>Served as a mentor, providing continuous guidance and support to my mentee throughout the journey.</p></div>
+          </article>
+          <article class="card cert-card">
+            <span class="cert-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 22l5-3 5 3-1.5-8"/></svg></span>
+            <div><h3>Graphics Design Bootcamp</h3><p class="meta">Code for Change · 2022</p><p>The bootcamp where I discovered my passion for design.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS (mini-game) ============ -->
+    <section id="skills" class="section section-warm">
+      <div class="container game-wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Skills</p>
+            <h2 class="section-title">Catch my skills, <em class="gold">dodge the bugs</em></h2>
+          </div>
+          <span class="game-rules">20-second round · 20 skills to find · bugs cost points</span>
+        </div>
+        <div class="game-layout">
+          <div class="game-stage" id="game-stage">
+            <div class="game-overlay" id="game-overlay">
+              <h3 id="game-title">Ready to play?</h3>
+              <p id="game-sub">20 of my skills rain down for 20 seconds, each one only once. Click them before they fall — but watch out for bugs.</p>
+              <div class="caught-list" id="caught-list"></div>
+              <button type="button" class="btn btn-cream btn-pill" id="game-start">Start game</button>
+            </div>
+          </div>
+          <div class="game-side">
+            <div class="stat"><span>Score</span><strong id="g-score">0</strong></div>
+            <div class="stat"><span class="stat-row"><span>Time</span><span id="g-secs">20s</span></span><div class="bar"><div class="bar-fill" id="g-bar"></div></div></div>
+            <div class="stat"><span>Best this visit</span><strong class="small" id="g-best">0</strong></div>
+            <div class="legend"><p><span class="pill pill-skill">Skill</span> catch it: <b>+1</b></p><p><span class="pill pill-bug">Bug</span> avoid it: <b>−2</b></p></div>
+          </div>
+        </div>
+        <noscript><p>Skills: UI/UX Design, Figma, Prototyping, Wireframing, Visual Design, Icon Design, Product Design, Product Management, Game Development, Software Development, Prompt Engineering, AI Workflow Automation, Market Research, Adobe Illustrator, Adobe Photoshop, Communication, Teamwork, Problem Solving, Time Management, Attention to Detail.</p></noscript>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section section-gold">
+      <div class="container contact-inner">
+        <div class="contact-info">
+          <p class="eyebrow dark">Contact</p>
+          <h2 class="contact-title">Let’s design something <em>thoughtful</em> together.</h2>
+          <p class="contact-lead">Have a game, an app or a messy flow? Drop a message — I reply in English, Nepali or Hindi.</p>
+          <div class="contact-links">
+            <a class="contact-link is-dark" href="mailto:samikshashresthawork@gmail.com">✉&nbsp; samikshashresthawork@gmail.com</a>
+            <a class="contact-link" href="tel:+9779863534422">☏&nbsp; +977 986 353 4422</a>
+            <p class="contact-link">⌂&nbsp; Shishuwa, Pokhara-30, Nepal</p>
+          </div>
+        </div>
+
+        <!-- The form opens the visitor's email app with the message filled in (see js/main.js). -->
+        <form class="contact-form" id="contact-form" novalidate>
+          <h3>Send a message</h3>
+          <label>Your name<input type="text" name="name" placeholder="Jane Doe" required autocomplete="name"></label>
+          <label>Email<input type="email" name="email" placeholder="you@company.com" required autocomplete="email"></label>
+          <label>Project details<textarea name="message" rows="4" placeholder="Tell me about your product…" required></textarea></label>
+          <button type="submit" class="btn btn-dark btn-pill btn-block">Send message →</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div>
+        <a href="#home" class="logo logo-light">Samiksha<span>.</span></a>
+        <p>UI/UX &amp; Product Designer · Pokhara, Nepal</p>
+      </div>
+      <nav class="social" aria-label="Social links">
+        <a href="https://www.behance.net/samikshshresth2" target="_blank" rel="noopener"><span aria-hidden="true">Bē</span>Behance</a>
+        <!-- TODO: add your LinkedIn profile URL -->
+        <a href="#" target="_blank" rel="noopener"><span aria-hidden="true">in</span>LinkedIn</a>
+        <!-- TODO: add your Pinterest profile URL -->
+        <a href="#" target="_blank" rel="noopener"><span aria-hidden="true">P</span>Pinterest</a>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year">2026</span> Samiksha Shrestha</span>
+      <a href="#home" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>

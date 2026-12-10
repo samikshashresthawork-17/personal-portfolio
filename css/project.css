@@ -1,0 +1,96 @@
+/* =========================================================
+   Project case-study pages (projects/*.html)
+   Uses the tokens and buttons from style.css
+   ========================================================= */
+.cs-header-inner { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-block: 16px; }
+.back-link {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px;
+  border-radius: 999px; background: var(--white); color: var(--ink); text-decoration: none; font-weight: 800; font-size: 14px;
+  transition: background-color .2s, color .2s;
+}
+.back-link:hover { background: var(--ink); color: var(--cream); }
+
+.cs-hero { padding-top: clamp(40px, 6vw, 80px); }
+.cs-title { margin-top: 14px; font-family: var(--font-serif); font-weight: 700; font-size: clamp(40px, 6.4vw, 88px); line-height: 1; letter-spacing: -.02em; }
+.cs-tagline { margin-top: 20px; max-width: 720px; font-size: clamp(17px, 1.8vw, 21px); line-height: 1.6; color: #3E3E38; }
+.cs-meta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+.cs-meta span { padding: 10px 16px; border-radius: 999px; background: var(--white); font-size: 14px; font-weight: 700; }
+.cs-meta b { color: var(--brown); font-weight: 700; margin-right: 6px; }
+.cs-meta .cs-cat { background: var(--ink); color: var(--gold); font-weight: 800; }
+
+.cs-showcase {
+  margin-top: 40px; border-radius: 36px; background: var(--tile);
+  padding: clamp(28px, 5vw, 64px) clamp(16px, 4vw, 48px);
+  display: flex; justify-content: center; align-items: center; gap: 28px; flex-wrap: wrap; min-height: 420px;
+}
+.shot-label { font-size: 13px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+/* web: browser frame */
+.browser { width: min(100%, 860px); border-radius: 20px; background: var(--white); box-shadow: 0 30px 60px rgba(31,42,36,.18); overflow: hidden; }
+.browser-bar { display: flex; align-items: center; gap: 7px; padding: 12px 16px; background: var(--ink); }
+.browser-bar i { width: 10px; height: 10px; border-radius: 50%; background: #8E887C; }
+.browser-bar i:first-child { background: var(--gold); }
+.browser-bar b { margin-left: 14px; flex: 1; max-width: 360px; height: 22px; border-radius: 6px; background: var(--ink-2); }
+.browser-body { padding: 24px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.browser-body .main { grid-column: 1 / -1; height: 150px; border-radius: 14px; background: var(--tile); display: flex; align-items: center; justify-content: center; }
+.browser-body span:not(.main) { height: 90px; border-radius: 12px; background: var(--cream); }
+.browser-body span:last-child { background: var(--gold); }
+/* app: phones */
+.phone { width: 220px; height: 450px; border-radius: 38px; background: var(--ink); padding: 10px; box-shadow: 0 30px 60px rgba(31,42,36,.22); }
+.phone:nth-child(1) { rotate: -5deg; translate: 0 16px; }
+.phone:nth-child(3) { rotate: 5deg; translate: 0 16px; }
+.phone-screen { height: 100%; border-radius: 30px; background: var(--white); display: flex; flex-direction: column; gap: 10px; padding: 30px 14px 14px; }
+.phone-screen .main { height: 120px; border-radius: 16px; background: var(--tile); display: flex; align-items: center; justify-content: center; font-size: 11px; }
+.phone-screen i { height: 14px; width: 70%; border-radius: 7px; background: #E6E0D2; }
+.phone-screen i + i { width: 50%; }
+.phone-screen b { margin-top: auto; height: 42px; border-radius: 14px; background: var(--ink); }
+/* game: landscape device */
+.console { width: min(100%, 760px); aspect-ratio: 2 / 1; border-radius: 40px; background: var(--ink); padding: 14px; box-shadow: 0 30px 60px rgba(31,42,36,.22); }
+.console-screen { height: 100%; border-radius: 28px; background: var(--ink-2); display: grid; grid-template-columns: 1fr 2.2fr 1fr; gap: 12px; padding: 18px; }
+.console-screen span { border-radius: 16px; background: #3B4A41; }
+.console-screen .main { background: var(--tile); display: flex; align-items: center; justify-content: center; }
+.console-screen .side { display: flex; flex-direction: column; gap: 10px; padding: 12px; }
+.console-screen .side i { height: 36px; border-radius: 10px; background: var(--gold); }
+.console-screen .side i + i { background: var(--cream); }
+@media (max-width: 640px) { .phone:nth-child(n+2) { display: none; } }
+/* app: real phone screenshots (already include their own device frame) */
+.phone-shot { width: 210px; display: block; border-radius: 34px; box-shadow: 0 30px 60px rgba(31,42,36,.22); }
+.phone-shot:nth-child(1):not(:only-child) { rotate: -5deg; translate: 0 16px; }
+.phone-shot:nth-child(3) { rotate: 5deg; translate: 0 16px; }
+@media (max-width: 640px) { .phone-shot:nth-child(n+2) { display: none; } }
+.phone-shot.solo { width: 260px; }
+
+.cs-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: clamp(28px, 5vw, 64px); }
+.cs-lead { margin-top: 14px; font-family: var(--font-serif); font-size: clamp(24px, 2.6vw, 32px); line-height: 1.3; }
+.cs-body { margin-top: 14px; font-size: 17px; line-height: 1.75; color: var(--text); }
+.cs-h2 { margin-bottom: 24px; font-family: var(--font-serif); font-weight: 500; font-size: clamp(30px, 3.6vw, 46px); }
+.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 18px; }
+.gallery figure { margin: 0; border-radius: 26px; overflow: hidden; background: var(--white); transition: transform .25s var(--ease), box-shadow .25s var(--ease); }
+.gallery figure:hover { transform: translateY(-4px); box-shadow: 0 16px 32px rgba(31,42,36,.1); }
+.gallery .img { aspect-ratio: 4 / 3; display: flex; align-items: center; justify-content: center; }
+.gallery img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.gallery img.full-shot { aspect-ratio: auto; object-fit: contain; background: var(--cream); display: block; }
+.gallery figcaption { padding: 16px 20px; font-size: 15px; font-weight: 700; }
+.gallery figcaption.tight { padding: 14px 18px; font-size: 14px; }
+.steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 14px; }
+.steps li { border-radius: 22px; background: var(--white); padding: 24px; }
+.steps .n { font-family: var(--font-serif); font-size: 26px; font-weight: 700; color: var(--gold-text); }
+.steps h3 { margin-top: 8px; font-size: 18px; font-weight: 800; }
+.steps p { margin-top: 6px; font-size: 14px; line-height: 1.6; color: var(--muted); }
+.outcome { margin-top: 18px; border-radius: 26px; background: var(--ink); color: var(--cream); padding: clamp(24px, 4vw, 40px); }
+.outcome .eyebrow { color: var(--gold); }
+.outcome p:last-child { margin-top: 12px; font-family: var(--font-serif); font-size: clamp(22px, 2.4vw, 30px); line-height: 1.35; }
+.behance-cta {
+  border-radius: 36px; background: var(--gold); padding: clamp(28px, 5vw, 56px);
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px;
+}
+.behance-cta h2 { margin-top: 10px; font-family: var(--font-serif); font-size: clamp(28px, 3.6vw, 46px); font-weight: 700; line-height: 1.1; }
+.behance-btn {
+  display: inline-flex; align-items: center; gap: 12px; min-height: 56px; padding: 0 28px; border-radius: 999px;
+  background: var(--ink); color: var(--cream); text-decoration: none; font-weight: 800; font-size: 16px;
+  transition: transform .2s var(--ease), box-shadow .2s var(--ease);
+}
+.behance-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 20px rgba(31,42,36,.25); }
+.behance-btn span { width: 32px; height: 32px; border-radius: 50%; background: var(--gold); color: var(--ink); display: flex; align-items: center; justify-content: center; font-size: 13px; }
+.next-project { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; padding-top: 28px; margin-top: 28px; border-top: 1px solid var(--line); }
+.next-project a { font-family: var(--font-serif); font-size: clamp(22px, 2.4vw, 30px); font-weight: 700; color: var(--ink); text-decoration: none; }
+.next-project a:hover { color: var(--brown); }
