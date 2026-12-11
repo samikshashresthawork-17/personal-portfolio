@@ -111,6 +111,13 @@
       }
       typed.textContent = words[w].slice(0, len);
     }, 75);
+  } else if (typed && reduceMotion) {
+    // Reduced-motion visitors skip the per-letter typing, but still get all four
+    // phrases — a plain swap every few seconds, no caret, no continuous motion.
+    const words = ['playful games.', 'calm mobile apps.', 'clear user flows.', 'smart AI workflows.'];
+    let w = 0;
+    typed.textContent = words[0];
+    setInterval(() => { w = (w + 1) % words.length; typed.textContent = words[w]; }, 3200);
   }
 
   /* ---------- Hero: colour-reveal photo ---------- */

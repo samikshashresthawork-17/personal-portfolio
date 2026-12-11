@@ -9,6 +9,10 @@
   transition: background-color .2s, color .2s;
 }
 .back-link:hover { background: var(--ink); color: var(--cream); }
+@media (max-width: 640px) {
+  .back-link { width: 44px; padding: 0; justify-content: center; }
+  .back-text { display: none; }
+}
 
 .cs-hero { padding-top: clamp(40px, 6vw, 80px); }
 .cs-title { margin-top: 14px; font-family: var(--font-serif); font-weight: 700; font-size: clamp(40px, 6.4vw, 88px); line-height: 1; letter-spacing: -.02em; }
