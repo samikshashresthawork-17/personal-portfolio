@@ -272,10 +272,11 @@
     hud();
   }
 
-  /* ---------- Contact form → opens the visitor's email app ---------- */
+  /* ---------- Contact form → emails submissions straight to Samiksha via FormSubmit ---------- */
   const form = document.getElementById('contact-form');
   if (form) {
     const status = form.querySelector('.form-status');
+    const submitBtn = form.querySelector('button[type="submit"]');
     form.addEventListener('submit', (event) => {
       event.preventDefault();
       const fields = [...form.querySelectorAll('input, textarea')];
@@ -286,12 +287,34 @@
         if (!ok) valid = false;
       });
       if (!valid) { status.textContent = 'Please fill in your name, a valid email and a few project details.'; return; }
+
       const { name, email, message } = Object.fromEntries(new FormData(form));
-      const subject = `Portfolio enquiry from ${name}`;
-      const body = `${message}\n\n— ${name} (${email})`;
-      window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-      status.textContent = 'Opening your email app… thanks for reaching out!';
-      form.reset();
+      const payload = {
+        name, email, message,
+        _subject: `Portfolio enquiry from ${name}`,
+        _template: 'table',
+        _captcha: 'false',
+      };
+
+      submitBtn.disabled = true;
+      status.textContent = 'Sending…';
+
+      fetch(`https://formsubmit.co/ajax/${CONTACT_EMAIL}`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify(payload),
+      })
+        .then((res) => { if (!res.ok) throw new Error('bad status'); return res.json(); })
+        .then(() => {
+          status.textContent = 'Thanks! Your message is on its way — I’ll reply soon.';
+          form.reset();
+        })
+        .catch(() => {
+          const subject = `Portfolio enquiry from ${name}`;
+          const body = `${message}\n\n— ${name} (${email})`;
+          status.innerHTML = `Hmm, that didn't go through. Please email me directly at <a href="mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}">${CONTACT_EMAIL}</a>.`;
+        })
+        .finally(() => { submitBtn.disabled = false; });
     });
   }
 
